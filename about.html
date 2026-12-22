@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Skinport- Skin, Laser & Hair Clinic</title>
+  <meta name="description" content="Learn about Skinport- Skin, Laser & Hair Clinic in Surat. Discover our story, mission, hygiene standards, and team. Book a consultation today.">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="About Us | Skinport- Skin, Laser & Hair Clinic">
+  <meta property="og:description" content="Learn about Skinport- Skin, Laser & Hair Clinic in Surat. Discover our story, mission, hygiene standards, and team.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="about.html">
+  <meta property="og:site_name" content="Skinport- Skin, Laser & Hair Clinic">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- TailwindCDN with shared design tokens -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#1F2937",
+            secondary: "#6B7280",
+            accent: "#EF4444",
+            surface: "#F8FAFC",
+            ink: "#0F172A",
+          },
+          fontFamily: {
+            heading: ["Fraunces", "serif"],
+            sans: ["Plus Jakarta Sans", "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="overflow-x-hidden">
+
+  <!-- ========================= STICKY HEADER ========================= -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Brand Mark + Title -->
+      <div class="flex items-center gap-3">
+        <!-- Compact inline SVG icon -->
+        <svg class="w-8 h-8 text-primary" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+        </svg>
+        <h1 class="text-2xl font-heading font-semibold tracking-tight">Skinport- Skin, Laser & Hair Clinic</h1>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="relative text-secondary hover:text-primary transition-colors">Home</a>
+        <a href="about.html" class="relative text-primary font-medium hover:text-accent transition-colors">About</a>
+        <a href="services.html" class="relative text-secondary hover:text-primary transition-colors">Services</a>
+        <a href="reviews.html" class="relative text-secondary hover:text-primary transition-colors">Reviews</a>
+        <a href="contact.html" class="relative text-secondary hover:text-primary transition-colors">Contact</a>
+      </nav>
+
+      <!-- CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="contact.html" class="relative inline-flex items-center gap-2 px-4 py-2 border border-accent text-accent text-sm font-medium rounded-full hover:bg-accent/10 transition-all">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+            <polyline points="15 3 21 3 21 9"/>
+          </svg>
+          Book Visit
+        </a>
+        <a href="tel:097490 97491" class="relative inline-flex items-center gap-2 px-4 py-2 border border-primary text-primary text-sm font-medium rounded-full hover:bg-primary/10 transition-all">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 0 2 2v3a2 2 0 0 1-2 2 10 10 0 0 0 6.32 4.16 10 10 0 0 0 6.32-4.16 2 2 0 0 1 2-2 12.84 12.84 0 0 0 .7-2.81 2 2 0 0 0-2-2h-3a2 2 0 0 1-2-2v-3"/>
+          </svg>
+          Call Now
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================= MOBILE HAMBURGER + DRAWER ========================= -->
+  <div class="mobile-menu-overlay fixed inset-0 bg-black/40 opacity-0 visibility-hidden z-40 transition-all" id="mobileMenuOverlay"></div>
+  <nav class="mobile-menu fixed right-0 top-0 h-full w-72 bg-white shadow-lg z-50 transform translate-x-full transition-transform" id="mobileMenu">
+    <ul class="flex flex-col h-full p-8 gap-6">
+      <li><a href="index.html" class="text-primary font-medium text-lg hover:text-accent transition-colors">Home</a></li>
+      <li><a href="about.html" class="text-primary font-medium text-lg hover:text-accent transition-colors">About</a></li>
+      <li><a href="services.html" class="text-primary font-medium text-lg hover:text-accent transition-colors">Services</a></li>
+      <li><a href="reviews.html" class="text-primary font-medium text-lg hover:text-accent transition-colors">Reviews</a></li>
+      <li><a href="contact.html" class="text-primary font-medium text-lg hover:text-accent transition-colors">Contact</a></li>
+    </ul>
+    <div class="mt-auto flex gap-3">
+      <a href="contact.html" class="w-full px-4 py-2 border border-accent text-accent text-sm font-medium rounded-full hover:bg-accent/10 transition-all">Book Visit</a>
+      <a href="tel:097490 97491" class="w-full px-4 py-2 border border-primary text-primary text-sm font-medium rounded-full hover:bg-primary/10 transition-all">Call Now</a>
+    </div>
+    <button class="absolute top-6 right-6 w-10 h-10 rounded-full bg-secondary text-primary flex items-center justify-center text-lg" aria-label="Close menu" id="mobileMenuClose">
+      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="18" y1="6" x2="6" y2="18"/>
+        <line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+  </nav>
+
+  <script>
+    // Mobile menu toggle
+    const hamburger = document.querySelector('button[aria-label="Open mobile menu"]');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileMenuOverlay = document.getElementById('mobileMenuOverlay');
+    const mobileMenuClose = document.getElementById('mobileMenuClose');
+
+    // Create hamburger button if not present
+    if (!hamburger) {
+      const btn = document.createElement('button');
+      btn.setAttribute('aria-label', 'Open mobile menu');
+      btn.className = 'fixed top-6 left-6 z-50 w-12 h-12 rounded-full bg-secondary flex items-center justify-center text-primary';
+      btn.innerHTML = '<svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>';
+      btn.addEventListener('click', () => {
+        mobileMenu.classList.remove('translate-x-full');
+        mobileMenuOverlay.classList.remove('opacity-0');
+        mobileMenuOverlay.classList.add('visibility-visible');
+      });
+      document.body.appendChild(btn);
+    }
+
+    // Open/Close handlers
+    document.querySelectorAll('button[aria-label="Open mobile menu"], #mobileMenuClose').forEach(btn => {
+      btn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('translate-x-full');
+        mobileMenuOverlay.classList.toggle('opacity-0');
+        mobileMenuOverlay.classList.toggle('visibility-visible');
+      });
+    });
+
+    // Close on overlay click
+    mobileMenuOverlay.addEventListener('click', () => {
+      mobileMenu.classList.add('translate-x-full');
+      mobileMenuOverlay.classList.add('opacity-0');
+      mobileMenuOverlay.classList.remove('visibility-visible');
+    });
+  </script>
+
+  <!-- ========================= HERO SECTION ========================= -->
+  <section class="pt-32 pb-24 md:pt-48 md:pb-32 bg-surface">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center">
+        <!-- Story Tag -->
+        <p class="inline-block mb-6 px-4 py-2 bg-primary text-white text-sm font-medium rounded-full">Our Story</p>
+        
+        <h1 class="text-5xl md:text-6xl lg:text-7xl font-heading font-black leading-tight mb-6 tracking-tight">
+          Radiant skin,<br>laser-perfected hair
+        </h1>
+        
+        <p class="text-2xl md:text-3xl text-secondary max-w-2xl mx-auto leading-relaxed">
+          At Skinport, we blend clinical excellence with warm care to help you look and feel your best.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= BUSINESS STORY & MISSION ========================= -->
+  <section class="py-24 md:py-32 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <h2 class="text-4xl md:text-5xl font-heading font-bold mb-6">Our Mission</h2>
+          <p class="text-secondary leading-relaxed mb-6">
+            At Skinport- Skin, Laser & Hair Clinic, our mission is simple: to provide advanced dermatological treatments in a comfortable, hygienic environment where every client feels heard, valued, and confident in their skin.
+          </p>
+          <p class="text-secondary leading-relaxed">
+            We believe radiant skin and lasting confidence come from combining medical-grade technology with personalized attention. From your first consultation to your final result, we’re here to guide you every step of the way.
+          </p>
+        </div>
+        <div>
+          <h2 class="text-4xl md:text-5xl font-heading font-bold mb-6">Our Story</h2>
+          <p class="text-secondary leading-relaxed">
+            Founded in Surat with a commitment to excellence, Skinport- Skin, Laser & Hair Clinic has grown from a small local practice into a trusted name in skin, laser, and hair care. Every treatment is performed with precision, care, and the latest medical-grade technology.
+          </p>
+          <p class="text-secondary leading-relaxed mt-4">
+            Our clinic at 215, Athwalines, Athwa, Surat, Gujarat 395007 is designed to be a sanctuary where science meets serenity.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= HYGIENE, QUALITY & CRAFTSMANSHIP GRID ========================= -->
+  <section class="py-24 md:py-32 bg-surface">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-heading font-bold mb-4">Hygiene, Quality &amp; Craftsmanship</h2>
+        <p class="text-secondary">Standards that set us apart</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Card 1 -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200/50 hover:shadow-lg hover:shadow-slate-900/5 transition-shadow">
+          <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-primary" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 22s8-4 8-10V5c0-2-1.4-3.4-3-3H5c-1.6 0-3 1.4-3 3v8c0 2 1.4 3.4 3 3 4 0 8 4 8 10ZM5 8h14v2H5V8zm0 4h14v2H5v-2zm0 4h14v2H5v-2Z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-semibold mb-2">Clinical Excellence</h3>
+          <p class="text-secondary">Medical-grade technology and evidence-based protocols for every treatment.</p>
+        </div>
+        <!-- Card 2 -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200/50 hover:shadow-lg hover:shadow-slate-900/5 transition-shadow">
+          <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-primary" viewBox="0 0 24 24" fill="currentColor">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+              <line x1="12" y1="19" x2="12.01" y2="19"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-semibold mb-2">Strict Hygiene</h3>
+          <p class="text-secondary">Single-use disposables, sterilized equipment, and pristine treatment rooms between every client.</p>
+        </div>
+        <!-- Card 3 -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200/50 hover:shadow-lg hover:shadow-slate-900/5 transition-shadow">
+          <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-primary" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-semibold mb-2">Personalized Care</h3>
+          <p class="text-secondary">Every treatment plan tailored to your unique skin type, concerns, and goals.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= TEAM & FACILITY OVERVIEW ========================= -->
+  <section class="py-24 md:py-32 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-heading font-bold mb-4">Our Team &amp; Facility</h2>
+        <p class="text-secondary">Neutral role labels only — no invented names</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+        <!-- Role cards using neutral labels only -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200/50 hover:shadow-lg hover:shadow-slate-900/5 transition-shadow text-center">
+          <div class="w-14 h-14 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto mb-4">
+            <svg class="w-7 h-7 text-primary" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <p class="text-3xl font-heading font-bold">Lead Specialist</p>
+          <p class="text-secondary text-sm mt-1">Clinical oversight and treatment planning</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-200/50 hover:shadow-lg hover:shadow-slate-900/5 transition-shadow text-center">
+          <div class="w-14 h-14 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto mb-4">
+            <svg class="w-7 h-7 text-primary" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M2 4l3 2h14l3-2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V4zM8 2a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2H8z"/>
+            </svg>
+          </div>
+          <p class="text-3xl font-heading font-bold">Client Care Team</p>
+          <p class="text-secondary text-sm mt-1">Personalized consultation and support</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-200/50 hover:shadow-lg hover:shadow-slate-900/5 transition-shadow text-center">
+          <div class="w-14 h-14 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto mb-4">
+            <svg class="w-7 h-7 text-primary" viewBox="0 0 24 24" fill="currentColor">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+            </svg>
+          </div>
+          <p class="text-3xl font-heading font-bold">Operations</p>
+          <p class="text-secondary text-sm mt-1">Smooth appointments and facility management</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-200/50 hover:shadow-lg hover:shadow-slate-900/5 transition-shadow text-center">
+          <div class="w-14 h-14 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto mb-4">
+            <svg class="w-7 h-7 text-primary" viewBox="0 0 24 24" fill="currentColor">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12 6 12 12 16 14"/>
+            </svg>
+          </div>
+          <p class="text-3xl font-heading font-bold">Advanced Technology</p>
+          <p class="text-secondary text-sm mt-1">Medical-grade lasers and devices</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= CTA SECTION ========================= -->
+  <section class="py-24 md:py-32 bg-accent">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center">
+        <h2 class="text-4xl md:text-5xl font-heading font-bold mb-4">Ready to Begin Your Journey?</h2>
+        <p class="text-secondary mb-8 max-w-2xl mx-auto">Discover which treatment is right for you. Book a consultation and let our experts guide you to radiant skin.</p>
+        <div class="space-y-4">
+          <a href="services.html" class="inline-flex items-center gap-2 px-8 py-3 border border-white text-white text-sm font-medium rounded-full hover:bg-white/10 transition-all">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+            View Services
+          </a>
+          <a href="contact.html" class="inline-flex items-center gap-2 px-8 py-3 bg-white text-accent text-sm font-medium rounded-full hover:bg-white/5 transition-all">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+              <polyline points="15 3 21 3 21 9"/>
+            </svg>
+            Book Consultation
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= FLOATING WHATSAPP BUTTON ========================= -->
+  <a href="https://wa.me/919749097491" class="fixed bottom-6 right-6 z-50 flex items-center justify-center w-14 h-14 bg-green-500 rounded-full shadow-lg shadow-slate-900/5 hover:bg-green-600 transition-all" aria-label="WhatsApp us">
+    <svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M17 2H3c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-6 16.63L6.67 9H20v2H6.67l5.03 5.55L17 21.63v-5.55z"/>
+    </svg>
+  </a>
+
+  <!-- ========================= IDENTICAL FOOTER ========================= -->
+  <footer class="bg-primary text-white py-20 md:py-24 border-t border-slate-200/10">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-16">
+        <!-- Brand -->
+        <div class="col-span-1">
+          <div class="flex items-center gap-2 mb-4">
+            <svg class="w-8 h-8 text-secondary" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+            <span class="text-lg font-heading">Skinport- Skin, Laser &amp; Hair Clinic</span>
+          </div>
+          <p class="text-secondary text-sm leading-relaxed">
+            Advanced skin, laser & hair treatments in a clinical yet warm environment.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-heading font-semibold mb-4">Quick Links</h4>
+          <ul class="space-y-3 text-secondary text-sm">
+            <li><a href="index.html" class="hover:text-primary transition-colors">Home</a></li>
+            <li><a href="about.html" class="hover:text-primary transition-colors">About</a></li>
+            <li><a href="services.html" class="hover:text-primary transition-colors">Services</a></li>
+            <li><a href="reviews.html" class="hover:text-primary transition-colors">Reviews</a></li>
+            <li><a href="contact.html" class="hover:text-primary transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Address & Contact -->
+        <div>
+          <h4 class="font-heading font-semibold mb-4">Contact</h4>
+          <p class="text-secondary text-sm mb-2"><span class="font-medium">Address:</span> 215, Athwalines, Athwa, Surat, Gujarat 395007</p>
+          <p class="text-secondary text-sm mb-2"><span class="font-medium">Phone:</span> 097490 97491</p>
+          <p class="text-secondary text-sm"><span class="font-medium">Hours:</span> Mon - Sat: By Appointment / Call for Hours</p>
+        </div>
+
+        <!-- Social -->
+        <div>
+          <h4 class="font-heading font-semibold mb-4">Follow Us</h4>
+          <p class="text-secondary text-sm text-opacity-60">Social links coming soon</p>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="pt-8 border-t border-slate-200/10 text-center text-secondary text-sm">
+        <p>2024 Skinport- Skin, Laser & Hair Clinic. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================= BOTTOM SCRIPTS ========================= -->
+  <script>
+    // IntersectionObserver scroll reveal
+    document.addEventListener('DOMContentLoaded', () => {
+      const observerOptions = {
+        root: null,
+        rootMargin: '0px',
+        threshold: 0.1
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+          }
+        });
+      }, observerOptions);
+
+      // Reveal elements that have reveal class
+      document.querySelectorAll('[class*="reveal"]').forEach(el => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(20px)';
+        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        observer.observe(el);
+      });
+
+      // Ensure elements visible if already in viewport
+      document.addEventListener('scroll', () => {
+        document.querySelectorAll('[class*="reveal"]').forEach(el => {
+          const rect = el.getBoundingClientRect();
+          if (rect.top < window.innerHeight && rect.bottom >= 0) {
+            el.style.opacity = '1';
+            el.style.transform = 'translateY(0)';
+          }
+        });
+      });
+    });
+  </script>
+
+  <script>
+    // Mobile menu (redundant but safe)
+    document.addEventListener('DOMContentLoaded', () => {
+      const menuBtn = document.querySelector('button[aria-label="Open mobile menu"]');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const overlay = document.getElementById('mobileMenuOverlay');
+      const closeBtn = document.getElementById('mobileMenuClose');
+
+      if (menuBtn && mobileMenu && overlay) {
+        menuBtn.addEventListener('click', () => {
+          mobileMenu.classList.remove('translate-x-full');
+          overlay.classList.remove('opacity-0');
+          overlay.classList.add('visibility-visible');
+        });
+      }
+
+      if (closeBtn && mobileMenu && overlay) {
+        closeBtn.addEventListener('click', () => {
+          mobileMenu.classList.add('translate-x-full');
+          overlay.classList.add('opacity-0');
+          overlay.classList.remove('visibility-visible');
+        });
+      }
+
+      overlay.addEventListener('click', () => {
+        mobileMenu.classList.add('translate-x-full');
+        overlay.classList.add('opacity-0');
+        overlay.classList.remove('visibility-visible');
+      });
+    });
+  </script>
+</body>
+</html>

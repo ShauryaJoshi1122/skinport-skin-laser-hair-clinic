@@ -1,0 +1,43 @@
+{
+  "niche": "skin-laser-hair",
+  "tone": "clinical yet warm",
+  "tagline": "Radiant skin, laser-perfected hair",
+  "primary_hex": "#1F2937",
+  "secondary_hex": "#6B7280",
+  "accent_hex": "#EF4444",
+  "surface_hex": "#F8FAFC",
+  "ink_hex": "#0F172A",
+  "heading_font": "Fraunces",
+  "body_font": "Plus Jakarta Sans",
+  "border_radius": "rounded-2xl",
+  "shadow_style": "shadow-lg shadow-slate-900/5",
+  "brand_initials": "SL",
+  "services": [
+    {
+      "name": "Facial Rejuvenation",
+      "short": "Advanced treatments to reduce signs of aging and improve skin texture.",
+      "benefit": "Youthful, glowing complexion"
+    },
+    {
+      "name": "Laser Hair Removal",
+      "short": "Permanent reduction of unwanted hair using medical-grade technology.",
+      "benefit": "Smooth skin, no maintenance"
+    },
+    {
+      "name": "Acne Treatment",
+      "short": "Targeted therapies to clear active breakouts and prevent scarring.",
+      "benefit": "Clear, confident skin"
+    },
+    {
+      "name": "Chemical Peels",
+      "short": "Professional exfoliation to reveal fresher, brighter skin underneath.",
+      "benefit": "Refined skin tone and texture"
+    },
+    {
+      "name": "Laser Tattoo Removal",
+      "short": "Safe and effective removal of unwanted tattoos using Q-switched lasers.",
+      "benefit": "Clear skin, no traces"
+    }
+  ],
+  "business_hours": "Mon - Sat: By Appointment / Call for Hours"
+}

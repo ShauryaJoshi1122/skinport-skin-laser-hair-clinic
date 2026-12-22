@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | Skinport- Skin, Laser & Hair Clinic</title>
+  <meta name="description" content="Skinport Skin Laser Hair Clinic Services - Facial Rejuvenation, Laser Hair Removal, Acne Treatment, Chemical Peels, Laser Tattoo Removal. Book your consultation today.">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Services | Skinport- Skin, Laser & Hair Clinic">
+  <meta property="og:description" content="Professional skin, laser & hair treatments. Facial rejuvenation, laser hair removal, acne therapy & more.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://skinport.com/services.html">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500&display=swap" rel="stylesheet">
+
+  <!-- TailwindCDN with shared config -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1F2937',
+            secondary: '#6B7280',
+            accent: '#EF4444',
+            surface: '#F8FAFC',
+            ink: '#0F172A'
+          },
+          fontFamily: {
+            heading: ['Fraunces', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="overflow-x-hidden bg-surface text-ink font-sans">
+
+  <!-- ========================= STICKY HEADER ========================= -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-sm border-b border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Brand Mark -->
+      <div class="flex items-center gap-2">
+        <!-- Inline SVG Brand Icon -->
+        <svg class="w-8 h-8 text-primary" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+        </svg>
+        <span class="text-xl font-heading font-bold tracking-tight">Skinport- Skin, Laser &amp; Hair Clinic</span>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="text-secondary hover:text-primary transition-colors">Home</a>
+        <a href="about.html" class="text-secondary hover:text-primary transition-colors">About</a>
+        <a href="services.html" class="text-primary relative after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 after:bg-primary after:transition-all after:duration-300 services-active:after:w-full">Services <span class="after:after:bg-primary after:after:content-'' after:after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:transition-all after:duration-300"></span></a>
+        <a href="reviews.html" class="text-secondary hover:text-primary transition-colors">Reviews</a>
+        <a href="contact.html" class="text-secondary hover:text-primary transition-colors">Contact</a>
+      </nav>
+
+      <!-- CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:097490 97491" class="inline-flex items-center px-4 py-2 border border-primary text-primary text-sm font-medium rounded-full hover:bg-primary/10 transition-all duration-200">
+          Call Now
+        </a>
+        <a href="contact.html" class="inline-flex items-center px-4 py-2 bg-primary text-white text-sm font-medium rounded-full hover:bg-red-500 transition-all duration-200">
+          Book Visit
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================= MOBILE DRAWER ========================= -->
+  <div class="fixed inset-0 z-40 hidden" id="mobileDrawer">
+    <div class="fixed inset-0 bg-ink/90 top-0 left-0 right-0 transform translate-x-full transition-transform duration-300 ease-in-out" id="mobileOverlay"></div>
+    <nav class="fixed inset-y-0 right-0 w-64 h-full bg-white p-6 transform translate-x-full transition-transform duration-300 ease-in-out" id="mobileNav">
+      <a href="index.html" class="block py-3 text-lg hover:text-accent transition-colors">Home</a>
+      <a href="about.html" class="block py-3 text-lg hover:text-accent transition-colors">About</a>
+      <a href="services.html" class="block py-3 text-lg hover:text-accent transition-colors">Services</a>
+      <a href="reviews.html" class="block py-3 text-lg hover:text-accent transition-colors">Reviews</a>
+      <a href="contact.html" class="block py-3 text-lg hover:text-accent transition-colors">Contact</a>
+      <div class="mt-8 pt-8 border-t border-slate-200/30 flex flex-col gap-3">
+        <a href="tel:097490 97491" class="text-accent font-medium">Call Now</a>
+        <a href="contact.html" class="text-secondary">Book Visit</a>
+      </div>
+    </nav>
+    <button class="absolute top-6 right-6 w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center text-sm" aria-label="Open mobile menu" id="mobileMenuBtn">
+      &#9776;
+    </button>
+  </div>
+
+  <!-- ========================= PAGE HERO ========================= -->
+  <section class="pt-32 pb-24 md:pt-48 md:pb-32">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-8 items-center">
+        <div>
+          <p class="text-accent text-sm font-medium uppercase tracking-wider mb-4">Our Services</p>
+          <h1 class="text-5xl md:text-6xl lg:text-7xl font-heading font-bold leading-tight mb-6">
+            Specialized Skin, Laser &amp; Hair Treatments
+          </h1>
+          <p class="text-secondary text-lg leading-relaxed mb-8 max-w-xl">
+            Discover our comprehensive range of advanced dermatological treatments designed to restore, renew, and reveal your most radiant skin.
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a href="contact.html" class="inline-flex items-center px-5 py-3 bg-primary text-white text-sm font-medium rounded-full hover:bg-red-500 transition-all duration-200">
+              Book Consultation
+            </a>
+          </div>
+        </div>
+        <div class="relative">
+          <!-- Service illustration - compact SVG -->
+          <div class="relative aspect-square md:aspect-none md:h-80">
+            <svg class="absolute inset-0 w-full h-full object-cover" viewBox="0 0 400 400" aria-hidden="true">
+              <path fill="#1F2937" d="M200 50c80 0 120 50 120 120s-40 120-120 120S80 170 80 88S120 50 200 50z"/>
+              <circle cx="200" cy="200" r="150" fill="#EF4444" opacity="0.15"/>
+              <path fill="#FFFFFF" d="M200 100c40 0 50 30 50 70s-10 70-50 70S160 170 160 130c0-40 10-70 50-70zM200 200c60 0 80 40 80 80s-20 80-80 80s-80-20-80-80s20-80 80-80zM320 240l-40 50-40-50c-2-3-5-5-8-5s-6 2-8 5l-40 50L80 240c-2 3-5 5-8 5s-6-2-8-5l40-50 40 50c2 3 5 5 8 5s6-2 8-5z"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= SERVICES CARDS ========================= -->
+  <section class="py-24 md:py-32">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-2 gap-5 md:grid-cols-3 lg:grid-cols-5">
+        <!-- Service 1: Facial Rejuvenation -->
+        <article class="group border rounded-2xl p-5 hover:shadow-lg hover:shadow-slate-900/5 transition-shadow duration-300">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-primary" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-semibold mb-2">Facial Rejuvenation</h3>
+          <p class="text-secondary text-sm leading-relaxed mb-4">
+            Advanced treatments to reduce signs of aging and improve skin texture.
+          </p>
+          <p class="text-primary font-medium">Youthful, glowing complexion</p>
+          <a href="contact.html" class="mt-4 inline-flex items-center text-accent text-sm font-medium hover:underline transition-colors">
+            Book This Service
+            <svg class="w-4 h-4 ml-2" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </article>
+
+        <!-- Service 2: Laser Hair Removal -->
+        <article class="group border rounded-2xl p-5 hover:shadow-lg hover:shadow-slate-900/5 transition-shadow duration-300">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-primary" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-semibold mb-2">Laser Hair Removal</h3>
+          <p class="text-secondary text-sm leading-relaxed mb-4">
+            Permanent reduction of unwanted hair using medical-grade technology.
+          </p>
+          <p class="text-primary font-medium">Smooth skin, no maintenance</p>
+          <a href="contact.html" class="mt-4 inline-flex items-center text-accent text-sm font-medium hover:underline transition-colors">
+            Book This Service
+            <svg class="w-4 h-4 ml-2" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </article>
+
+        <!-- Service 3: Acne Treatment -->
+        <article class="group border rounded-2xl p-5 hover:shadow-lg hover:shadow-slate-900/5 transition-shadow duration-300">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-primary" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-semibold mb-2">Acne Treatment</h3>
+          <p class="text-secondary text-sm leading-relaxed mb-4">
+            Targeted therapies to clear active breakouts and prevent scarring.
+          </p>
+          <p class="text-primary font-medium">Clear, confident skin</p>
+          <a href="contact.html" class="mt-4 inline-flex items-center text-accent text-sm font-medium hover:underline transition-colors">
+            Book This Service
+            <svg class="w-4 h-4 ml-2" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </article>
+
+        <!-- Service 4: Chemical Peels -->
+        <article class="group border rounded-2xl p-5 hover:shadow-lg hover:shadow-slate-900/5 transition-shadow duration-300">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-primary" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-semibold mb-2">Chemical Peels</h3>
+          <p class="text-secondary text-sm leading-relaxed mb-4">
+            Professional exfoliation to reveal fresher, brighter skin underneath.
+          </p>
+          <p class="text-primary font-medium">Refined skin tone and texture</p>
+          <a href="contact.html" class="mt-4 inline-flex items-center text-accent text-sm font-medium hover:underline transition-colors">
+            Book This Service
+            <svg class="w-4 h-4 ml-2" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </article>
+
+        <!-- Service 5: Laser Tattoo Removal -->
+        <article class="group border rounded-2xl p-5 hover:shadow-lg hover:shadow-slate-900/5 transition-shadow duration-300">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-primary" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-semibold mb-2">Laser Tattoo Removal</h3>
+          <p class="text-secondary text-sm leading-relaxed mb-4">
+            Safe and effective removal of unwanted tattoos using Q-switched lasers.
+          </p>
+          <p class="text-primary font-medium">Clear skin, no traces</p>
+          <a href="contact.html" class="mt-4 inline-flex items-center text-accent text-sm font-medium hover:underline transition-colors">
+            Book This Service
+            <svg class="w-4 h-4 ml-2" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= HOW IT WORKS ========================= -->
+  <section class="py-24 md:py-32 bg-primary/5">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-8 items-center">
+        <div class="space-y-4">
+          <p class="text-accent text-sm font-medium uppercase tracking-wider mb-4">How It Works</p>
+          <h2 class="text-4xl md:text-5xl font-heading font-bold leading-tight mb-6">Your Journey to Radiant Skin</h2>
+          <ol class="space-y-3 text-secondary leading-relaxed">
+            <li class="flex items-start gap-3">
+              <div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center flex-shrink-0">
+                <svg class="w-4 h-4 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                </svg>
+              </div>
+              <div>
+                <h4 class="font-heading font-medium mb-1">Reach Out / Book</h4>
+                <p class="text-xs text-slate-400">Fill our online form or call to schedule your appointment.</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center flex-shrink-0">
+                <svg class="w-4 h-4 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                </svg>
+              </div>
+              <div>
+                <h4 class="font-heading font-medium mb-1">Consultation / Visit</h4>
+                <p class="text-xs text-slate-400">Personalized skin analysis and treatment planning with our experts.</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center flex-shrink-0">
+                <svg class="w-4 h-4 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                </svg>
+              </div>
+              <div>
+                <h4 class="font-heading font-medium mb-1">Quality Delivery &amp; Follow-up</h4>
+                <p class="text-xs text-slate-400">Receive your treatment with premium care and ongoing support.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <!-- Visual stepper -->
+        <div class="space-y-4">
+          <div class="flex items-center justify-center space-x-4">
+            <div class="w-12 h-12 rounded-full bg-primary flex items-center justify-center text-white font-bold text-sm relative">
+              1
+              <span class="absolute -bottom-1 -right-1 w-3 h-3 rounded-full bg-surface"></span>
+            </div>
+            <span class="text-accent text-sm arrow">→</span>
+            <div class="w-12 h-12 rounded-full bg-secondary/20 flex items-center justify-center text-secondary font-bold text-sm relative">
+              2
+              <span class="absolute -bottom-1 -right-1 w-3 h-3 rounded-full bg-surface"></span>
+            </div>
+            <span class="text-accent text-sm arrow">→</span>
+            <div class="w-12 h-12 rounded-full bg-secondary/20 flex items-center justify-center text-secondary font-bold text-sm relative">
+              3
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= INTERACTIVE FAQ ========================= -->
+  <section class="py-24 md:py-32">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-8 items-center">
+        <div>
+          <p class="text-accent text-sm font-medium uppercase tracking-wider mb-4">Frequently Asked Questions</p>
+          <h2 class="text-4xl md:text-5xl font-heading font-bold leading-tight mb-6">Need More Information?</h2>
+          <p class="text-secondary text-lg leading-relaxed mb-6 max-w-xl">
+            Find answers to common questions about our treatments, pricing, and what to expect during your visit.
+          </p>
+          <div class="space-y-2">
+            <!-- FAQ 1 -->
+            <div class="border rounded-2xl overflow-hidden">
+              <div class="p-4 cursor-pointer flex items-between justify-between border-b border-slate-200/50 last:border-0" data-question="What should I expect during my first visit?">
+                <span class="text-primary font-heading font-medium">What should I expect during my first visit?</span>
+                <svg class="w-4 h-4 transition-transform duration-200" viewBox="0 0 24 24" fill="currentColor" id="icon1">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </div>
+              <div class="p-4 text-secondary text-sm hidden" id="answer1">
+                <p>During your first visit, we'll conduct a comprehensive skin analysis, discuss your concerns and goals, and recommend personalized treatment options. The consultation typically takes 30-45 minutes.</p>
+              </div>
+            </div>
+
+            <!-- FAQ 2 -->
+            <div class="border rounded-2xl overflow-hidden">
+              <div class="p-4 cursor-pointer flex items-between justify-between border-b border-slate-200/50 last:border-0" data-question="How many sessions are typically needed?">
+                <span class="text-primary font-heading font-medium">How many sessions are typically needed?</span>
+                <svg class="w-4 h-4 transition-transform duration-200" viewBox="0 0 24 24" fill="currentColor" id="icon2">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </div>
+              <div class="p-4 text-secondary text-sm hidden" id="answer2">
+                <p>The number of sessions varies by treatment and individual skin response. Most clients see significant results within 4-6 sessions, with maintenance sessions recommended annually.</p>
+              </div>
+            </div>
+
+            <!-- FAQ 3 -->
+            <div class="border rounded-2xl overflow-hidden">
+              <div class="p-4 cursor-pointer flex items-between justify-between border-b border-slate-200/50 last:border-0" data-question="Is the treatment painful?">
+                <span class="text-primary font-heading font-medium">Is the treatment painful?</span>
+                <svg class="w-4 h-4 transition-transform duration-200" viewBox="0 0 24 24" fill="currentColor" id="icon3">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </div>
+              <div class="p-4 text-secondary text-sm hidden" id="answer3">
+                <p>Most clients describe the sensation as a mild rubber band snap. We offer cooling techniques and can apply numbing cream for comfort. Pain tolerance varies by individual and treatment area.</p>
+              </div>
+            </div>
+
+            <!-- FAQ 4 -->
+            <div class="border rounded-2xl overflow-hidden">
+              <div class="p-4 cursor-pointer flex items-between justify-between border-b border-slate-200/50 last:border-0" data-question="Are there any side effects?">
+                <span class="text-primary font-heading font-medium">Are there any side effects?</span>
+                <svg class="w-4 h-4 transition-transform duration-200" viewBox="0 0 24 24" fill="currentColor" id="icon4">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </div>
+              <div class="p-4 text-secondary text-sm hidden" id="answer4">
+                <p>Common side effects are mild and temporary, including redness, slight swelling, or tingling. These typically resolve within a few hours to a few days. We provide detailed aftercare instructions.</p>
+              </div>
+            </div>
+
+            <!-- FAQ 5 -->
+            <div class="border rounded-2xl overflow-hidden">
+              <div class="p-4 cursor-pointer flex items-between justify-between border-t border-slate-200/50" data-question="What is the recovery time?">
+                <span class="text-primary font-heading font-medium">What is the recovery time?</span>
+                <svg class="w-4 h-4 transition-transform duration-200" viewBox="0 0 24 24" fill="currentColor" id="icon5">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </div>
+              <div class="p-4 text-secondary text-sm hidden" id="answer5">
+                <p>Recovery depends on the treatment. Most clients return to normal activities immediately. Some treatments like chemical peels may have 1-3 days of mild peeling or sensitivity, which we'll discuss during consultation.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual accent -->
+        <div class="relative aspect-[3/4] rounded-2xl overflow-hidden bg-secondary/20">
+          <svg class="absolute inset-0 w-full h-full" viewBox="0 0 400 300" aria-hidden="true">
+            <path fill="#1F2937" d="M0 0L400 0L400 300L0 300Z"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= FLOATING WHATSAPP ========================= -->
+  <a href="https://wa.me/919749097491" class="fixed bottom-6 right-6 z-50 flex items-center justify-center w-14 h-14 rounded-full bg-primary shadow-lg shadow-slate-900/5 hover:bg-red-500 transition-all duration-200" aria-label="WhatsApp us">
+    <svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M17.1 5.5c-.4-.7-1.1-1.1-1.9-1.1-1.6 0-2.5 1.6-2.5 3.3 0 1.5.9 2.8 2.4 3.2v1.8c0 .3.1.5.2.7l.2.2c-.5 1-1.2 1.8-2 2.2-1.4.6-3.1.6-3.7 0-.7-.5-1.4-1.2-1.9-1.2-.7-1.4-1.3-2.4-1.3-2.5v-.7c1.5-.3 2.4-1.4 3.2-3.2 1.2-2.2 1.2-3.7 0-4.9-.6-1-1.5-1.8-2.4-1.5-1.2v-.7c-.6 1.5-1.6 2.9-3 3.7-.7.5-1.4.9-2.2.9-1.5 0-2.7-1.2-3.1-2.9-.4-1.4-.8-2.8-1.5-3.7l.1-.1zM12 2c1.5 0 2.7.9 3.4 2.2h-.2c.8-1.5 2-2.2 3.5-2.2 2.2 0 3.3 1.7 3.3 3.8v.3c0 2.4-1.6 3.4-3.5 3.3-.6.1-1.3.2-2 .2h-.3c1.8 1.4 2.9 3.3 2.9 5.5v.2c0 1.5-.9 2.6-2.3 3.1-.8.3-1.7.5-2.6.5-2 0-3.2-1.6-3.2-3.5v-.2c0-2.5 1.4-3.7 3.3-3.7 1.5 0 2.7.9 3.4 2.2h-.3c.9 2.5 2 4.5 2.9 6.3.5 1.3.7 2.5.7 3.7v.3c0 2.4-1.5 3.4-3.4 3.3-.8.1-1.6.2-2.4.2h-.2c1.6 1.5 2.8 3.5 3.8 5.6.5 1.2.7 2.5.7 3.8v.3c0 2.3-.9 3.4-2.4 3.9-.9.4-2 .6-3.4.6-1.5.1-2.9-.1-4.3-.7l-.2-.2c.5-1.2.8-2.5 1.1-3.8 1-2.3 1.5-4.8 1.5-7.3v-.7c0-1.5-.5-2.7-1.5-3.8zm-4.2 6.3c0 .9-.3 1.7-.8 2.3-.5.5-1.1.9-1.8 1.1-.6.2-1.3.2-1.9 0-.5-.3-1-.8-1.3-.3-.2-.6-.4-.8-.5-.2-.1-.4-.2-.5-.2-.1 0-.2.1-.2.1v.2c0 .6.3 1.2.8 1.6.3.3.6.5.9.6.3 0 .7-.1.9-.3.2-.2.3-.4.3-.7 0 0-1-1.3-3-3.5 1.4.5 2.8.8 4.2.8 1.6 0 3-.7 4.2-2.3.6-.9.8-2 .8-3.2 0-.7-.2-1.4-.7-2-.3-.3-.6-.5-.9-.6-.3 0-.5-.1-.7-.2-.1-.1-.2-.3-.2-.4v-.2c0-.9.3-1.8.8-2.5.3-.5.6-.9.9-1.3.3-.4.5-.9.6-1.3.1-.4.2-.8.3-1.1.1-.2.2-.4.3-.5.1-.1.1-.2.1-.3v-.2c0-.5.1-1.1.2-1.6.1-.4.1-.8.1-1.3 0-.5-.1-1-.2-1.4-.1-.2-.3-.3-.5-.3-.2 0-.4.1-.6.2-.2.1-.3.3-.4.5-.1.2-.2.4-.2.6 0 .3.1.5.2.7.1.2.2.4.3.5.1.1.1.3.1.5 0 .4-.1.6-.2.8-.1.2-.2.3-.3.4z"/>
+    </svg>
+  </a>
+
+  <!-- ========================= FOOTER ========================= -->
+  <footer class="bg-primary/5 border-t border-slate-200/30">
+    <div class="max-w-7xl mx-auto px-6 py-12 md:py-16">
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="space-y-4">
+          <div class="flex items-center gap-3 mb-4">
+            <svg class="w-8 h-8 text-primary" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+            <span class="text-xl font-heading font-bold tracking-tick">Skinport- Skin, Laser &amp; Hair Clinic</span>
+          </div>
+          <p class="text-secondary text-sm leading-relaxed">
+            Professional dermatological care for skin, laser &amp; hair treatments.
+          </p>
+        </div>
+
+        <div class="space-y-4">
+          <h4 class="font-heading font-medium text-primary mb-3">Quick Links</h4>
+          <ul class="space-y-2 text-secondary hover:text-primary transition-colors">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="space-y-4">
+          <h4 class="font-heading font-medium text-primary mb-3">Contact</h4>
+          <p class="text-secondary text-sm flex items-center gap-2">
+            <svg class="w-4 h-4 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.34 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.34-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.33 8.96 8.96 0 0 1-2.02.87 2 2 0 0 0-2.1 2.01q-.3.2-.7.2h-3.07l.58 2.19a2 2 0 0 1-1.98 1.44H7.5l.23 1.55a2 2 0 0 1-1.68.83 6.97 6.97 0 0 1-1.65-.51 2 2 0 0 1-.95-1.33q0-.2.08-.4.1-.2.23-.5l.46-1.36q.42-.95.76-1.95 1.19-2.1 2.28-3.05zM7.52 2c-.72 0-1.33.56-1.65.83-.33.26-.5.57-.5.93v1.58l2.07.72c.07.03.15.05.23.05.31 0 .58-.1.78-.23l2.77-1.03c.57-.21 1.08-.5 1.53-.87.39-.31.68-.66.88-.98.17-.28.28-.55.3-.83l-.3-1.08c-.08-.3-.2-.58-.3-.83z"/>
+            </svg>
+            215, Athwalines, Athwa, Surat, Gujarat 395007
+          </p>
+          <p class="text-secondary text-sm flex items-center gap-2">
+            <svg class="w-4 h-4 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.34 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.34-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.33 8.96 8.96 0 0 1-2.02.87 2 2 0 0 0-2.1 2.01q-.3.2-.7.2h-3.07l.58 2.19a2 2 0 0 1-1.98 1.44H7.5l.23 1.55a2 2 0 0 1-1.68.83 6.97 6.97 0 0 1-1.65-.51 2 2 0 0 1-.95-1.33q0-.2.08-.4.1-.2.23-.5l.46-1.36q.42-.95.76-1.95 1.19-2.1 2.28-3.05zM7.52 2c-.72 0-1.33.56-1.65.83-.33.26-.5.57-.5.93v1.58l2.07.72c.07.03.15.05.23.05.31 0 .58-.1.78-.23l2.77-1.03c.57-.21 1.08-.5 1.53-.87.39-.31.68-.66.88-.98.17-.28.28-.55.3-.83l-.3-1.08c-.08-.3-.2-.58-.3-.83z"/>
+            </svg>
+            097490 97491
+          </p>
+          <p class="text-secondary text-sm">
+            Mon - Sat: By Appointment / Call for Hours
+          </p>
+        </div>
+      </div>
+
+      <div class="mt-8 pt-8 border-t border-slate-200/30 flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="text-slate-400 text-sm">2024 Skinport- Skin, Laser &amp; Hair Clinic. All rights reserved.</p>
+        <div class="flex gap-6 text-slate-400 text-sm">
+          <a href="#" class="hover:text-primary transition-colors" aria-label="Instagram">Instagram</a>
+          <a href="#" class="hover:text-primary transition-colors" aria-label="Facebook">Facebook</a>
+          <a href="#" class="hover:text-primary transition-colors" aria-label="Twitter">Twitter</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================= SHARED SCRIPTS ========================= -->
+  <script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    const mobileNav = document.getElementById('mobileNav');
+    const mobileOverlay = document.getElementById('mobileOverlay');
+
+    function openMobileMenu() {
+      mobileDrawer.classList.remove('translate-x-full');
+      mobileOverlay.classList.remove('hidden');
+      mobileOverlay.classList.add('block');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeMobileMenu() {
+      mobileDrawer.classList.add('translate-x-full');
+      mobileOverlay.classList.add('hidden');
+      mobileOverlay.classList.remove('block');
+      document.body.style.overflow = '';
+    }
+
+    if (mobileMenuBtn) {
+      mobileMenuBtn.addEventListener('click', openMobileMenu);
+    }
+    if (mobileOverlay) {
+      mobileOverlay.addEventListener('click', closeMobileMenu);
+    }
+
+    // Close mobile menu on nav link click
+    const mobileNavLinks = mobileNav.querySelectorAll('a');
+    mobileNavLinks.forEach(link => {
+      link.addEventListener('click', closeMobileMenu);
+    });
+  </script>
+
+  <script>
+    // FAQ Accordion with +/- icons
+    document.addEventListener('DOMContentLoaded', function() {
+      const faqQuestions = document.querySelectorAll('[data-question]');
+
+      faqQuestions.forEach(btn => {
+        btn.addEventListener('click', function() {
+          const answerId = this.getAttribute('data-question').replace(/\s+/g, '') + '1';
+          const answer = document.getElementById('answer' + answerId.replace('question', ''));
+          const icon = this.querySelector('svg');
+          const isHidden = answer.classList.contains('hidden');
+
+          // Toggle answer visibility
+          if (isHidden) {
+            answer.classList.remove('hidden');
+            // Rotate icon 180 degrees
+            if (icon) {
+              icon.style.transform = 'rotate(180deg)';
+            }
+          } else {
+            answer.classList.add('hidden');
+            // Reset icon
+            if (icon) {
+              icon.style.transform = 'rotate(0deg)';
+            }
+          }
+
+          // Close other open answers
+          faqQuestions.forEach(otherBtn => {
+            if (otherBtn !== btn) {
+              const otherId = otherBtn.getAttribute('data-question').replace(/\s+/g, '') + '1';
+              const otherAnswer = document.getElementById('answer' + otherId.replace('question', ''));
+              const otherIcon = otherBtn.querySelector('svg');
+              if (otherAnswer) otherAnswer.classList.add('hidden');
+              if (otherIcon) otherIcon.style.transform = 'rotate(0deg)';
+            }
+          });
+        });
+      });
+    });
+  </script>
+
+  <script>
+    // IntersectionObserver scroll reveal
+    document.addEventListener('DOMContentLoaded', function() {
+      const revealElements = document.querySelectorAll('.reveal');
+
+      const observer = new IntersectionObserver(function(entries) {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+          } else {
+            // Keep visible if already in viewport
+            if (!entry.target.classList.contains('visible')) {
+              entry.target.classList.remove('visible');
+            }
+          }
+        });
+      }, {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      });
+
+      revealElements.forEach(el => {
+        // Ensure elements are visible by default
+        el.style.opacity = '1';
+        el.style.transform = 'translateY(0)';
+        observer.observe(el);
+      });
+    });
+  </script>
+</body>
+</html>

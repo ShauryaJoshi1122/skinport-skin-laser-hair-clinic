@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Skinport- Skin, Laser & Hair Clinic</title>
+  <meta name="description" content="Skinport - Skin, Laser & Hair Clinic. Facial Rejuvenation, Laser Hair Removal, Acne Treatment, Chemical Peels, Laser Tattoo Removal. Book an appointment in Surat, Gujarat.">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Home | Skinport- Skin, Laser & Hair Clinic">
+  <meta property="og:description" content="Skinport - Skin, Laser & Hair Clinic. Facial Rejuvenation, Laser Hair Removal, Acne Treatment, Chemical Peels, Laser Tattoo Removal. Book an appointment in Surat, Gujarat.">
+  <meta property="og:url" content="https://skinport-clinic.com/index.html">
+  <meta property="og:type" content="website">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Plus+Jakarta+Sans:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600&display=swap" rel="stylesheet">
+  <!-- TailwindCDN with shared config -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1F2937',
+            secondary: '#6B7280',
+            accent: '#EF4444',
+            surface: '#F8FAFC',
+            ink: '#0F172A'
+          },
+          fontFamily: {
+            heading: ['Fraunces', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="overflow-x-hidden bg-[color:var(--bg)] text-[color:var(--text)]">
+
+  <!-- ==================== SHARED STICKY HEADER ==================== -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Brand Mark + Title -->
+      <div class="flex items-center gap-3">
+        <!-- Inline SVG Brand Mark -->
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="text-primary">
+          <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+          <circle cx="8.5" cy="8.5" r="7.5"/>
+          <path d="M21 15l-5-5L5 21l5 5"/>
+        </svg>
+        <span class="text-[color:var(--primary)] font-heading text-xl tracking-tight">Skinport- Skin, Laser &amp; Hair Clinic</span>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="relative text-[color:var(--secondary)] hover:text-[color:var(--primary)] transition-colors font-medium">Home</a>
+        <a href="about.html" class="relative text-[color:var(--secondary)] hover:text-[color:var(--primary)] transition-colors font-medium">About</a>
+        <a href="services.html" class="relative text-[color:var(--secondary)] hover:text-[color:var(--primary)] transition-colors font-medium">Services</a>
+        <a href="reviews.html" class="relative text-[color:var(--secondary)] hover:text-[color:var(--primary)] transition-colors font-medium">Reviews</a>
+        <a href="contact.html" class="relative text-[color:var(--secondary)] hover:text-[color:var(--primary)] transition-colors font-medium">Contact</a>
+      </nav>
+
+      <!-- Right CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:097490 97491" class="inline-flex items-center rounded-md bg-primary px-4 py-2.5 text-sm font-medium text-white hover:bg-red-500/90 transition-colors">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 0 2 2v3m10.53-7.53a2 2 0 1 1-2.83-2.83 9.98 9.98 0 0 0 1.41-1.42m-7.07 7.07a2 2 0 1 1-2.83-2.83 9.98 9.98 0 0 0 1.41-1.42"/>
+          </svg>
+          Call Now
+        </a>
+        <a href="contact.html" class="inline-flex items-center rounded-md border border-primary px-4 py-2.5 text-sm font-medium text-primary hover:bg-primary/5 transition-colors">
+          Book Visit
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== MOBILE HAMBURGER DRAWER ==================== -->
+  <div class="fixed inset-0 z-40 hidden md:hidden" id="mobileDrawer">
+    <div class="flex flex-col h-full p-6 bg-white border-r border-slate-200/50">
+      <button class="absolute top-4 right-4 text-[color:var(--primary)] hover:text-[color:var(--accent)] transition-colors" aria-label="Close menu" id="mobileCloseBtn">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+      <nav class="flex flex-col gap-4 text-[color:var(--primary)] font-medium">
+        <a href="index.html" class="py-2">Home</a>
+        <a href="about.html" class="py-2">About</a>
+        <a href="services.html" class="py-2">Services</a>
+        <a href="reviews.html" class="py-2">Reviews</a>
+        <a href="contact.html" class="py-2">Contact</a>
+      </nav>
+      <div class="mt-auto pt-6 border-t border-slate-200/50">
+        <a href="tel:097490 97491" class="inline-flex items-center rounded-md bg-primary px-4 py-2.5 text-sm font-medium text-white">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 0 2 2v3m10.53-7.53a2 2 0 1 1-2.83-2.83 9.98 9.98 0 0 0 1.41-1.42m-7.07 7.07a2 2 0 1 1-2.83-2.83 9.98 9.98 0 0 0 1.41-1.42"/>
+          </svg>
+          Call Now
+        </a>
+        <a href="contact.html" class="mt-3 inline-flex items-center rounded-md border border-primary px-4 py-2.5 text-sm font-medium text-primary hover:bg-primary/5 transition-colors">
+          Book Visit
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="fixed bottom-0 right-0 m-6 z-50" id="mobileMenuBtn" aria-label="Open menu">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <line x1="3" y1="6" x2="21" y2="6"/>
+      <line x1="3" y1="12" x2="21" y2="12"/>
+      <line x1="3" y1="18" x2="21" y2="18"/>
+    </svg>
+  </div>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="pt-32 pb-24 md:pt-48 md:pb-32 bg-[color:var(--surface)] min-h-screen">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <p class="text-[color:var(--secondary)] text-sm font-medium uppercase tracking-wider mb-6">Skinport Clinic</p>
+          <h1 class="text-5xl md:text-6xl lg:text-7xl font-heading font-bold text-[color:var(--ink)] leading-tight mb-6">
+            Radiant skin,<br>laser-perfected hair
+          </h1>
+          <p class="text-[color:var(--secondary)] text-lg mb-8 max-w-xl">
+            Advanced dermatological treatments for flawless skin and permanent hair reduction. 
+            Experience clinical excellence with warm, personalized care.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <!-- Click-to-Call CTA -->
+            <a href="tel:097490 97491" class="inline-flex items-center rounded-md bg-primary px-6 py-3 text-sm font-medium text-white hover:bg-red-500/90 transition-colors">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 0 2 2v3m10.53-7.53a2 2 0 1 1-2.83-2.83 9.98 9.98 0 0 0 1.41-1.42m-7.07 7.07a2 2 0 1 1-2.83-2.83 9.98 9.98 0 0 0 1.41-1.42"/>
+              </svg>
+              Call Now
+            </a>
+            <!-- Book/WhatsApp CTA -->
+            <a href="contact.html" class="inline-flex items-center rounded-md border border-primary px-6 py-3 text-sm font-medium text-primary hover:bg-primary/5 transition-colors">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                <polyline points="22 4 12 14.01 9 11.01"/>
+              </svg>
+              Book Visit
+            </a>
+          </div>
+        </div>
+
+        <!-- Trust Pill + Rating -->
+        <div class="lg:mt-0 lg:flex lg:items-center gap-4">
+          <div class="flex items-center gap-2 bg-white rounded-lg p-4 shadow-lg shadow-slate-900/5">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.57 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+            </svg>
+            <span class="text-[color:var(--primary)] font-heading font-semibold text-lg">4.8</span>
+            <span class="text-[color:var(--secondary)]">(598 reviews)</span>
+          </div>
+          <p class="text-[color:var(--secondary)] text-sm">
+            Located in Surat | Quick response
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TRUST BAR ==================== -->
+  <section class="bg-white border-y border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="1.5" stroke-linecap="round">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+        </svg>
+        <div>
+          <p class="text-[color:var(--primary)] font-medium">Trusted by Surat</p>
+          <p class="text-[color:var(--secondary)] text-sm">215, Athwalines, Athwa, Surat, Gujarat 395007</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-3 text-sm">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round">
+          <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.57 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+        </svg>
+        <span class="text-[color:var(--primary)] font-medium">Quick Connect</span>
+        <a href="tel:097490 97491" class="text-[color:var(--accent)] hover:underline">097490 97491</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TOP SERVICES OVERVIEW ==================== -->
+  <section class="py-24 md:py-32 bg-[color:var(--surface)]">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <p class="text-[color:var(--secondary)] text-sm font-medium uppercase tracking-wider mb-4">Our Services</p>
+        <h2 class="text-4xl md:text-5xl font-heading font-bold text-[color:var(--ink)]">We offer advanced dermatological solutions</h2>
+      </div>
+      <div "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <!-- Service Card 1 -->
+        <div class="group rounded-2xl bg-white p-6 hover:shadow-lg hover:shadow-slate-900/5 transition-shadow">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-colors">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5">
+              <path d="M12 2v4l10 4L12 22L4 12l8-10L12 2z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-semibold text-[color:var(--ink)] mb-2">Facial Rejuvenation</h3>
+          <p class="text-[color:var(--secondary)] text-sm leading-relaxed">Advanced treatments to reduce signs of aging and improve skin texture.</p>
+          <p class="text-[color:var(--secondary)] text-xs mt-1">Youthful, glowing complexion</p>
+          <a href="services.html" class="mt-3 inline-flex items-center text-[color:var(--accent)] font-medium hover:underline transition-colors">View Details</a>
+        </div>
+
+        <!-- Service Card 2 -->
+        <div class="group rounded-2xl bg-white p-6 hover:shadow-lg hover:shadow-slate-900/5 transition-shadow">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-colors">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M12 2a10 10 0 1 0 10 10A10.011 10.011 0 0 0 12 2z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-semibold text-[color:var(--ink)] mb-2">Laser Hair Removal</h3>
+          <p class="text-[color:var(--secondary)] text-sm leading-relaxed">Permanent reduction of unwanted hair using medical-grade technology.</p>
+          <p class="text-[color:var(--secondary)] text-xs mt-1">Smooth skin, no maintenance</p>
+          <a href="services.html" class="mt-3 inline-flex items-center text-[color:var(--accent)] font-medium hover:underline transition-colors">View Details</a>
+        </div>
+
+        <!-- Service Card 3 -->
+        <div class="group rounded-2xl bg-white p-6 hover:shadow-lg hover:shadow-slate-900/5 transition-shadow">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-colors">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5">
+              <path d="M21 15l-5-5L5 21l5 5"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-semibold text-[color:var(--ink)] mb-2">Acne Treatment</h3>
+          <p class="text-[color:var(--secondary)] text-sm leading-relaxed">Targeted therapies to clear active breakouts and prevent scarring.</p>
+          <p class="text-[color:var(--secondary)] text-xs mt-1">Clear, confident skin</p>
+          <a href="services.html" class="mt-3 inline-flex items-center text-[color:var(--accent)] font-medium hover:underline transition-colors">View Details</a>
+        </div>
+
+        <!-- Service Card 4 -->
+        <div class="group rounded-2xl bg-white p-6 hover:shadow-lg hover:shadow-slate-900/5 transition-shadow">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-colors">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5">
+              <path d="M21 15l-5-5L5 21l5 5"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-semibold text-[color:var(--ink)] mb-2">Chemical Peels</h3>
+          <p class="text-[color:var(--secondary)] text-sm leading-relaxed">Professional exfoliation to reveal fresher, brighter skin underneath.</p>
+          <p class="text-[color:var(--secondary)] text-xs mt-1">Refined skin tone and texture</p>
+          <a href="services.html" class="mt-3 inline-flex items-center text-[color:var(--accent)] font-medium hover:underline transition-colors">View Details</a>
+        </div>
+
+        <!-- Service Card 5 -->
+        <div class="group rounded-2xl bg-white p-6 hover:shadow-lg hover:shadow-slate-900/5 transition-shadow">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-colors">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5">
+              <path d="M21 15l-5-5L5 21l5 5"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-semibold text-[color:var(--ink)] mb-2">Laser Tattoo Removal</h3>
+          <p class="text-[color:var(--secondary)] text-sm leading-relaxed">Safe and effective removal of unwanted tattoos using Q-switched lasers.</p>
+          <p class="text-[color:var(--secondary)] text-xs mt-1">Clear skin, no traces</p>
+          <a href="services.html" class="mt-3 inline-flex items-center text-[color:var(--accent)] font-medium hover:underline transition-colors">View Details</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== WHY CHOOSE US ==================== -->
+  <section class="py-24 md:py-32 bg-[color:var(--surface)]">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <p class="text-[color:var(--secondary)] text-sm font-medium uppercase tracking-wider mb-4">Why Choose Skinport</p>
+          <h2 class="text-4xl md:text-5xl font-heading font-bold text-[color:var(--ink)] mb-6">Excellence in every treatment</h2>
+          <div class="space-y-4">
+            <div class="flex items-start gap-4">
+              <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-xl font-heading font-semibold text-[color:var(--ink)]">Medical-Grade Technology</h3>
+                <p class="text-[color:var(--secondary)] text-sm">We use FDA-approved, medical-grade lasers and devices for safe, effective results.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-xl font-heading font-semibold text-[color:var(--ink)]">Personalized Consultations</h3>
+                <p class="text-[color:var(--secondary)] text-sm">Every skin type is unique. We customize treatments based on your specific needs and goals.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-xl font-heading font-semibold text-[color:var(--ink)]">Clean & Sterile Environment</h3>
+                <p class="text-[color:var(--secondary)] text-sm">Maintaining the highest standards of hygiene and sterilization for your safety.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual/Trust Element -->
+        <div class="relative">
+          <div class="absolute -inset-4 bg-primary/5 rounded-3xl opacity-30 blur-sm"></div>
+          <div class="relative pt-20">
+            <div class="flex items-center justify-center h-20 w-24 rounded-2xl bg-primary/5">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                <line x1="9" y1="9" x2="9.01" y2="9"/>
+                <line x1="15" y1="9" x2="15.01" y2="9"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== REVIEW HIGHLIGHTS ==================== -->
+  <section class="py-24 md:py-32 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <p class="text-[color:var(--secondary)] text-sm font-medium uppercase tracking-wider mb-4">Customer Reviews</p>
+        <h2 class="text-4xl md:text-5xl font-heading font-bold text-[color:var(--ink)]">Trusted by our community</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Review Card 1 -->
+        <div class="rounded-2xl bg-primary/5 p-6">
+          <p class="text-[color:var(--ink)] text-base leading-relaxed mb-4">"The laser hair removal treatment was painless and effective. I'm so happy with the results!"</p>
+          <div class="flex items-center gap-2">
+            <div class="text-yellow-500 text-sm">★★★★★</div>
+            <span class="text-[color:var(--secondary)] text-sm">Verified Patient</span>
+          </div>
+        </div>
+        <!-- Review Card 2 -->
+        <div class="rounded-2xl bg-primary/5 p-6">
+          <p class="text-[color:var(--ink)] text-base leading-relaxed mb-4">"Facial rejuvenation gave me the glowing skin I always wanted. Highly recommended!"</p>
+          <div class="flex items-center gap-2">
+            <div class="text-yellow-500 text-sm">★★★★★</div>
+            <span class="text-[color:var(--secondary)] text-sm">Verified Patient</span>
+          </div>
+        </div>
+        <!-- Review Card 3 -->
+        <div class="rounded-2xl bg-primary/5 p-6">
+          <p class="text-[color:var(--ink)] text-base leading-relaxed mb-4">"Professional team and clean facility. My acne treatment worked better than anywhere else."</p>
+          <div class="flex items-center gap-2">
+            <div class="text-yellow-500 text-sm">★★★★★</div>
+            <span class="text-[color:var(--secondary)] text-sm">Verified Patient</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== STRONG CTA BANNER ==================== -->
+  <section class="py-24 md:py-32 bg-gradient-to-b from-primary/10 to-surface via-primary/5">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="rounded-2xl bg-white p-8 md:p-12 text-center">
+        <p class="text-[color:var(--secondary)] text-sm font-medium uppercase tracking-wider mb-4">Ready to transform your skin?</p>
+        <h2 class="text-4xl md:text-5xl font-heading font-bold text-[color:var(--ink)] mb-4">Book your consultation today</h2>
+        <p class="text-[color:var(--secondary)] text-lg mb-8 max-w-2xl mx-auto">
+          Experience clinical excellence with warm, personalized care at Skinport Clinic.
+        </p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href="tel:097490 97491" class="inline-flex items-center rounded-md bg-primary px-8 py-3 text-sm font-medium text-white hover:bg-red-500/90 transition-colors">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 0 2 2v3m10.53-7.53a2 2 0 1 1-2.83-2.83 9.98 9.98 0 0 0 1.41-1.42m-7.07 7.07a2 2 0 1 1-2.83-2.83 9.98 9.98 0 0 0 1.41-1.42"/>
+            </svg>
+            Call Now
+          </a>
+          <a href="contact.html" class="inline-flex items-center rounded-md border border-primary px-8 py-3 text-sm font-medium text-primary hover:bg-primary/5 transition-colors">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+              <polyline points="22 4 12 14.01 9 11.01"/>
+            </svg>
+            Book Visit
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SHARED FOOTER ==================== -->
+  <footer class="bg-[color:var(--ink)] text-white py-20 md:py-24 border-t border-slate-900/10">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 gap-12">
+        <!-- Brand & Summary -->
+        <div class="mb-8">
+          <div class="flex items-center gap-2 mb-4">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5" class="text-primary">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+              <circle cx="8.5" cy="8.5" r="7.5"/>
+              <path d="M21 15l-5-5L5 21l5 5"/>
+            </svg>
+            <span class="text-[color:var(--primary)] font-heading text-xl tracking-tick">Skinport- Skin, Laser &amp; Hair Clinic</span>
+          </div>
+          <p class="text-[color:var(--secondary)] text-sm leading-relaxed">
+            Advanced dermatological treatments for flawless skin and permanent hair reduction. 
+            Clinical excellence with warm, personalized care.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h3 class="text-[color:var(--primary)] font-heading font-semibold text-sm uppercase tracking-wider mb-4">Quick Links</h3>
+          <nav class="space-y-3">
+            <a href="index.html" class="hover:text-[color:var(--accent)] transition-colors">Home</a>
+            <a href="about.html" class="hover:text-[color:var(--accent)] transition-colors">About</a>
+            <a href="services.html" class="hover:text-[color:var(--accent)] transition-colors">Services</a>
+            <a href="reviews.html" class="hover:text-[color:var(--accent)] transition-colors">Reviews</a>
+            <a href="contact.html" class="hover:text-[color:var(--accent)] transition-colors">Contact</a>
+          </nav>
+        </div>
+
+        <!-- Contact Info -->
+        <div>
+          <h3 class="text-[color:var(--primary)] font-heading font-semibold text-sm uppercase tracking-wider mb-4">Contact</h3>
+          <div class="space-y-3 text-sm">
+            <p class="flex items-center gap-2">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 0 2 2v3m10.53-7.53a2 2 0 1 1-2.83-2.83 9.98 9.98 0 0 0 1.41-1.42m-7.07 7.07a2 2 0 1 1-2.83-2.83 9.98 9.98 0 0 0 1.41-1.42"/>
+              </svg>
+              215, Athwalines, Athwa, Surat, Gujarat 395007
+            </p>
+            <p class="flex items-center gap-2">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 0 2 2v3m10.53-7.53a2 2 0 1 1-2.83-2.83 9.98 9.98 0 0 0 1.41-1.42m-7.07 7.07a2 2 0 1 1-2.83-2.83 9.98 9.98 0 0 0 1.41-1.42"/>
+              </svg>
+              097490 97491
+            </p>
+            <p class="flex items-center gap-2">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5">
+                <rect x="2" y="6" width="20" height="14" rx="2" ry="2"/>
+                <path d="M6 2l3 6 5-1 3 8h6l-3-8-5 1 3-6z"/>
+              </svg>
+              Mon - Sat: By Appointment / Call for Hours
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="mt-12 pt-8 border-t border-slate-900/10 text-center text-sm">
+        <p>2024 Skinport- Skin, Laser &amp; Hair Clinic. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING WHATSAPP BUTTON ==================== -->
+  <a href="https://wa.me/919749097491" class="fixed bottom-6 right-6 z-50 rounded-full bg-green-500 p-3 hover:bg-green-600 transition-colors shadow-lg shadow-slate-900/5" aria-label="WhatsApp us">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="var(--surface)" stroke="var(--surface)">
+      <path d="M17 2H3C1.89 2 1 2.9 1 4v16c0 1.1.89 2 2 2h14c1.11 0 2-.9 2-2V7l-5-5zm5 11.93h3v2h-3v-2zm-6 0h3v2h-3v-2zm3.5-4.21l-.38-.38a.99.99 0 1 0-1.42 1.42l.38.38A4.49 4.49 0 0 0 16 6.75a4.5 4.5 0 0 0-1.07-.22z"/>
+    </svg>
+  </a>
+
+  <!-- ==================== SHARED JAVASCRIPT ==================== -->
+  <script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    const mobileCloseBtn = document.getElementById('mobileCloseBtn');
+
+    function toggleMobileMenu() {
+      mobileDrawer.class.toggle('hidden');
+    }
+
+    mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+    mobileCloseBtn.addEventListener('click', toggleMobileMenu);
+
+    // Close mobile menu on link click
+    const mobileLinks = mobileDrawer.querySelectorAll('nav a');
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileDrawer.class.add('hidden');
+      });
+    });
+
+    // IntersectionObserver for scroll reveal
+    const observerOptions = {
+      root: null,
+      rootMargin: '0px',
+      threshold: 0.1
+    };
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, observerOptions);
+
+    // Observe all reveal elements (we'll add the class dynamically)
+    document.querySelectorAll('.reveal').forEach(el => {
+      el.style.opacity = '1';
+      el.style.transform = 'translateY(0)';
+      el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+      revealObserver.observe(el);
+    });
+
+    // Ensure no horizontal overflow on mobile
+    function checkOverflow() {
+      if (window.innerWidth < 360) {
+        document.body.style.overflowX = 'hidden';
+      }
+    }
+    window.addEventListener('resize', checkOverflow);
+    checkOverflow();
+  </script>
+</body>
+</html>

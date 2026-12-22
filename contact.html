@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Booking | Skinport- Skin, Laser & Hair Clinic</title>
+  <meta name="description" content="Contact Skinport- Skin, Laser & Hair Clinic in Surat. Book facial rejuvenation, laser hair removal, acne treatment, chemical peels, or laser tattoo removal. Get directions, business hours, and submit a booking inquiry.">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Contact & Booking | Skinport- Skin, Laser & Hair Clinic">
+  <meta property="og:description" content="Contact Skinport- Skin, Laser & Hair Clinic in Surat. Book facial rejuvenation, laser hair removal, acne treatment, chemical peels, or laser tattoo removal.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://skinport.com/contact.html">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600&display=swap" rel="stylesheet">
+  <!-- TailwindCDN with shared design tokens -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#1F2937",
+            secondary: "#6B7280",
+            accent: "#EF4444",
+            surface: "#F8FAFC",
+            ink: "#0F172A"
+          },
+          fontFamily: {
+            heading: ["Fraunces", "serif"],
+            sans: ["Plus Jakarta Sans", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="overflow-x-hidden bg-surface text-ink font-sans">
+
+  <!-- ========================= STICKY HEADER ========================= -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-sm border-b border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <!-- Brand Mark + Title -->
+      <div class="flex items-center gap-3">
+        <!-- Inline SVG Icon (compact) -->
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" class="text-primary">
+          <rect x="6" y="6" width="20" height="20" rx="4"/>
+          <circle cx="16" cy="16" r="5"/>
+          <path d="M10 12l4 4l4-4"/>
+        </svg>
+        <span class="text-xl font-bold tracking-tight font-heading">Skinport- Skin, Laser & Hair Clinic</span>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="relative text-secondary hover:text-primary transition-colors">Home</a>
+        <a href="about.html" class="relative text-secondary hover:text-primary transition-colors">About</a>
+        <a href="services.html" class="relative text-secondary hover:text-primary transition-colors">Services</a>
+        <a href="reviews.html" class="relative text-secondary hover:text-primary transition-colors">Reviews</a>
+        <a href="contact.html" class="relative text-primary font-medium">Contact</a>
+      </nav>
+
+      <!-- Right CTA Buttons -->
+      <div class="flex items-center gap-4">
+        <a href="tel:097490 97491" class="relative inline-flex items-center px-4 py-2 border border-primary text-primary text-sm font-medium rounded-full hover:bg-primary/10 transition-all">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 0 2 2v3m10.53-7.53a2 2 0 1 1-2.83-2.83 9.98 9.98 0 0 0 1.41-1.43 2 2 0 0 1 2.83 0 9.98 9.98 0 0 0 1.41 1.43zM11 7.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z"/>
+          </svg>
+          Call Now
+        </a>
+        <a href="contact.html" class="relative inline-flex items-center px-4 py-2 bg-accent text-white text-sm font-medium rounded-full hover:bg-accent/90 transition-all">
+          Book Visit
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================= MOBILE DRAWER ========================= -->
+  <div class="mobile-drawer fixed inset-0 z-40 bg-primary/95 hidden left top-0 transform translate-x-full sm:translate-x-0 transition-transform duration-300" id="mobileDrawer">
+    <div class="h-full w-full border-r border-slate-200/50 p-6 flex flex-col gap-6">
+      <button class="absolute top-4 right-4 text-white text-2xl font-bold opacity-70" aria-label="Close menu" onclick="closeMobileMenu()">×</button>
+      <nav class="flex flex-col gap-4">
+        <a href="index.html" class="text-white hover:text-accent transition-colors">Home</a>
+        <a href="about.html" class="text-white hover:text-accent transition-colors">About</a>
+        <a href="services.html" class="text-white hover:text-accent transition-colors">Services</a>
+        <a href="reviews.html" class="text-white hover:text-accent transition-colors">Reviews</a>
+        <a href="contact.html" class="text-accent font-medium">Contact</a>
+      </nav>
+      <div class="mt-auto text-white text-sm">
+        <p>215, Athwalines, Athwa, Surat, Gujarat 395007</p>
+        <p>097490 97491</p>
+        <p>Mon - Sat: By Appointment</p>
+      </div>
+    </div>
+  </div>
+
+  <button class="fixed bottom-6 right-6 z-50 bg-accent text-white p-3 rounded-full hover:bg-accent/90 shadow-lg shadow-slate-900/5 transition-all" aria-label="Open mobile menu" onclick="toggleMobileMenu()">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <line x1="3" y1="6" x2="21" y2="6"/>
+      <line x1="3" y1="12" x2="21" y2="12"/>
+      <line x1="3" y1="18" x2="21" y2="18"/>
+    </svg>
+  </button>
+
+  <!-- ========================= MAIN CONTENT ========================= -->
+  <main class="pt-20 pb-32 px-6">
+
+    <!-- Section: Quick Action Cards -->
+    <section class="max-w-4xl mx-auto space-y-4">
+      <div class="grid grid-cols-2 gap-3 md:grid-cols-4">
+        <!-- Click-to-call card -->
+        <a href="tel:097490 97491" class="group block p-4 border rounded-2xl border-slate-300 hover:border-accent hover:bg-accent/5 transition-colors">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="group-hover:text-accent transition-colors">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 0 2 2v3m10.53-7.53a2 2 0 1 1-2.83-2.83 9.98 9.98 0 0 0 1.41-1.43 2 2 0 0 1 2.83 0 9.98 9.98 0 0 0 1.41 1.43zM11 7.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z"/>
+          </svg>
+          <div class="ml-3">
+            <p class="text-sm text-secondary group-hover:text-primary transition-colors">Click to Call</p>
+            <p class="text-xs">097490 97491</p>
+          </div>
+        </a>
+
+        <!-- WhatsApp card -->
+        <a href="https://wa.me/919749097491" target="_blank" rel="noopener" class="group block p-4 border rounded-2xl border-slate-300 hover:border-accent hover:bg-accent/5 transition-colors">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="group-hover:text-accent transition-colors">
+            <path d="M2.33 17.23a5 5 0 0 1 7.16 3.06 5 5 0 0 1 3.06 7.16 5 5 0 0 1-3.06 7.16 5 5 0 0 1-7.16 3.06 5 5 0 0 1-3.06-7.16 5 5 0 0 1-3.06-7.16 5 5 0 0 1 3.06-7.16 5 5 0 0 1 7.16-3.06z"/>
+            <path d="M12 2l3.29 6.86a1 1 0 0 0 .71.16l6.88-1.12a1 1 0 0 0-.13-.71L12 2zm6.2 6.86a1 1 0 0 0 .16-.71l-1.12-6.88a1 1 0 0 0-.71-.71L18.2 4.2a1 1 0 0 0-.71-.71l-6.88 1.12a1 1 0 0 0-.16.71L12 8.2zM4.93 4.93a1 1 0 1 0 1.41 1.41l1.41-1.41a1 1 0 0 0-1.41-1.41l-1.41 1.41a1 1 0 0 0-1.41 1.41l1.41 1.41zm6.72 10.68a1 1 0 0 0-.71-.71l-1.12-6.88a1 1 0 0 0-.71.71l6.88 1.12a1 1 0 0 0 .71.71l-6.88-1.12zM8.2 12a1 1 0 0 0 .71 1.41l1.12-6.88a1 1 0 0 0-.71-.71l-1.12 6.88a1 1 0 0 0 .71 1.41l1.12-6.88z"/>
+          </svg>
+          <div class="ml-3">
+            <p class="text-sm text-secondary group-hover:text-primary transition-colors">WhatsApp</p>
+            <p class="text-xs">919749097491</p>
+          </div>
+        </a>
+
+        <!-- Business Hours card -->
+        <div class="group block p-4 border rounded-2xl border-slate-300 hover:border-accent hover:bg-accent/5 transition-colors flex items-center gap-2">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="12" cy="12" r="10"/>
+            <polyline points="12 6 12 12 16 14"/>
+          </svg>
+          <div>
+            <p class="text-sm text-secondary">Business Hours</p>
+            <p class="text-xs">Mon - Sat: By Appointment</p>
+          </div>
+        </div>
+
+        <!-- Address card -->
+        <div class="group block p-4 border rounded-2xl border-slate-300 hover:border-accent hover:bg-accent/5 transition-colors flex items-center gap-2">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0ZM12 3a1 1 0 0 0-1 1v7h2V4zm0 6a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/>
+          </svg>
+          <div>
+            <p class="text-sm text-secondary">Address</p>
+            <p class="text-xs">215, Athwalines, Athwa, Surat, Gujarat 395007</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Google Maps Embed -->
+    <section class="my-12">
+      <h2 class="text-2xl font-bold font-heading text-primary mb-4">Location</h2>
+      <div class="rounded-2xl overflow-hidden bg-white shadow-lg shadow-slate-900/5">
+        <!-- Google Maps Embed -->
+        <iframe class="w-full h-[420]" src="https://maps.google.com/maps?q=Skinport-%20Skin%2C%20Laser%20%26%20Hair%20Clinic%20215%2C%20Athwalines%2C%20Athwa%2C%20Surat%2C%20Gujarat%20395007&output=embed" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="p-4 text-center">
+          <a href="https://www.google.com/maps/place/Skinport-+Skin,+Laser+%26+Hair+Clinic/data=!4m7!3m6!1s0x3be04dc25c304691:0xb0029f3c72935a5a!8m2!3d21.1745192!4d72.7961742!16s%2Fg%2F11h5w2b14k!19sChIJkUYwXMJN4DsRWlqTcjyfArA?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1" target="_blank" rel="noopener" class="inline-block text-accent font-medium hover:underline">Open in Google Maps</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Booking / Inquiry Form -->
+    <section class="max-w-2xl mx-auto">
+      <h2 class="text-2xl font-bold font-heading text-primary mb-6">Book a Consultation</h2>
+      <form id="bookingForm" novalidate>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-sm font-medium mb-2">Full Name</label>
+            <input type="text" name="fullName" required class="w-full px-4 py-3 border rounded-2xl border-slate-300 focus:ring-2 focus:ring-accent focus:outline-none transition-colors placeholder-slate-400">
+          </div>
+          <div>
+            <label class="block text-sm font-medium mb-2">Phone Number</label>
+            <input type="tel" name="phone" class="w-full px-4 py-3 border rounded-2xl border-slate-300 focus:ring-2 focus:ring-accent focus:outline-none transition-colors placeholder-slate-400">
+          </div>
+        </div>
+        <div class="mb-4">
+          <label class="block text-sm font-medium mb-2">Service</label>
+          <select name="service" required class="w-full px-4 py-3 border rounded-2xl border-slate-300 focus:ring-2 focus:ring-accent focus:outline-none transition-colors placeholder-slate-400">
+            <option value="" disabled selected>Select a service</option>
+            <option value="Facial Rejuvenation">Facial Rejuvenation</option>
+            <option value="Laser Hair Removal">Laser Hair Removal</option>
+            <option value="Acne Treatment">Acne Treatment</option>
+            <option value="Chemical Peels">Chemical Peels</option>
+            <option value="Laser Tattoo Removal">Laser Tattoo Removal</option>
+          </select>
+        </div>
+        <div class="mb-4">
+          <label class="block text-sm font-medium mb-2">Preferred Date & Time</label>
+          <input type="datetime-local" name="datetime" required class="w-full px-4 py-3 border rounded-2xl border-slate-300 focus:ring-2 focus:ring-accent focus:outline-none transition-colors placeholder-slate-400">
+        </div>
+        <div>
+          <label class="block text-sm font-medium mb-2">Message</label>
+          <textarea rows="3" name="message" class="w-full px-4 py-3 border rounded-2xl border-slate-300 focus:ring-2 focus:ring-accent focus:outline-none transition-colors placeholder-slate-400 resize-none"></textarea>
+        </div>
+        <button type="submit" class="w-full px-6 py-3 bg-accent text-white text-sm font-medium rounded-2xl hover:bg-accent/90 transition-all">
+          Submit Inquiry
+        </button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- ========================= IDENTICAL FOOTER ========================= -->
+  <footer class="bg-primary/5 text-sm text-slate-300 border-t border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-6 py-8">
+      <div class="grid grid-cols-1 md:grid-cols-5 gap-8">
+        <!-- Brand -->
+        <div class="col-span-1 md:col-span-2">
+          <div class="flex items-center gap-3 mb-4">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="6" y="6" width="20" height="20" rx="4"/>
+              <circle cx="16" cy="16" r="5"/>
+              <path d="M10 12l4 4l4-4"/>
+            </svg>
+            <span class="font-bold font-heading text-primary">Skinport- Skin, Laser &amp; Hair Clinic</span>
+          </div>
+          <p class="text-opacity-60">Radiant skin, laser-perfected hair. Professional skin, laser &amp; hair treatments in Surat.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h3 class="font-medium mb-3">Quick Links</h3>
+          <nav class="space-y-2">
+            <a href="index.html" class="hover:text-primary transition-colors">Home</a>
+            <a href="about.html" class="hover:text-primary transition-colors">About</a>
+            <a href="services.html" class="hover:text-primary transition-colors">Services</a>
+            <a href="reviews.html" class="hover:text-primary transition-colors">Reviews</a>
+            <a href="contact.html" class="hover:text-primary transition-colors">Contact</a>
+          </nav>
+        </div>
+
+        <!-- Address/Phone -->
+        <div>
+          <h3 class="font-medium mb-3">Contact</h3>
+          <ul class="space-y-2">
+            <li class="flex items-center gap-2">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 0 2 2v3m10.53-7.53a2 2 0 1 1-2.83-2.83 9.98 9.98 0 0 0 1.41-1.43 2 2 0 0 1 2.83 0 9.98 9.98 0 0 0 1.41 1.43zM11 7.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z"/></svg>
+              <span>215, Athwalines, Athwa, Surat, Gujarat 395007</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 0 2 2v3m10.53-7.53a2 2 0 1 1-2.83-2.83 9.98 9.98 0 0 0 1.41-1.43 2 2 0 0 1 2.83 0 9.98 9.98 0 0 0 1.41 1.43zM11 7.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z"/></svg>
+              <span>097490 97491</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <span>Mon - Sat: By Appointment</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Social (empty but structured) -->
+        <div>
+          <h3 class="font-medium mb-3">Follow Us</h3>
+          <p class="text-opacity-50">Social links coming soon.</p>
+        </div>
+      </div>
+      <div class="mt-8 pt-8 border-t border-slate-200/50">
+        <p class="text-center text-opacity-50">© 2024 Skinport- Skin, Laser & Hair Clinic. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================= BOTTOM SCRIPTS ========================= -->
+  <script>
+    // Mobile menu toggle
+    function toggleMobileMenu() {
+      const drawer = document.getElementById('mobileDrawer');
+      const btn = document.querySelector('button[aria-label="Open mobile menu"]');
+      if (drawer.classList.contains('hidden')) {
+        drawer.classList.remove('hidden');
+        drawer.classList.add('translate-x-0');
+        btn.setAttribute('aria-label', 'Close mobile menu');
+      } else {
+        drawer.classList.add('hidden');
+        drawer.classList.remove('translate-x-0');
+        btn.setAttribute('aria-label', 'Open mobile menu');
+      }
+    }
+    function closeMobileMenu() {
+      const drawer = document.getElementById('mobileDrawer');
+      const btn = document.querySelector('button[aria-label="Close menu"]');
+      drawer.classList.add('hidden');
+      drawer.classList.remove('translate-x-0');
+      btn.setAttribute('aria-label', 'Open mobile menu');
+    }
+
+    // Close drawer on link click
+    document.querySelectorAll('#mobileDrawer a').forEach(link => {
+      link.addEventListener('click', closeMobileMenu);
+    });
+  </script>
+
+  <script>
+    // Booking form submission with vanilla JS validation
+    document.getElementById('bookingForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      const form = this;
+      const name = form.elements.fullName.value.trim();
+      const phone = form.elements.phone.value.trim();
+      const service = form.elements.service.value;
+      const datetime = form.elements.datetime.value.trim();
+      const message = form.elements.message.value.trim();
+      
+      // Basic validation
+      if (!name || !service || !datetime) {
+        alert('Please fill in all required fields (Name, Service, Date/Time).');
+        return;
+      }
+      
+      // Build WhatsApp link if phone exists
+      const phoneNorm = phone.replace(/\s+/g, '');
+      const waUrl = phoneNorm ? `https://wa.me/${phoneNorm}?text=Booking%20Inquiry%0A%0AName%3A%20${encodeURIComponent(name)}%0AService%3A%20${encodeURIComponent(service)}%0APreferred%20Date%20%26%20Time%3A%20${encodeURIComponent(datetime)}%0AMessage%3A%20${encodeURIComponent(message)}` : null;
+      
+      // Show confirmation
+      const confirmation = document.createElement('div');
+      confirmation.className = 'fixed top-0 left-0 right-0 bottom-0 bg-white z-50 flex items-center justify-center';
+      confirmation.innerHTML = `
+        <div class="bg-surface rounded-2xl p-8 max-w-sm w-full text-center border border-slate-200/50">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="accent" margin="0 auto 16px">
+            <path d="M20 6L9 17l-5-5"/>
+          </svg>
+          <h3 class="text-xl font-bold font-heading mb-2">Thank you!</h3>
+          <p class="text-slate-600 mb-6">Your inquiry has been submitted successfully.</p>
+          ${waUrl ? `<p class="text-accent text-sm font-medium mb-4">We'll contact you on WhatsApp shortly.</p>` : ''}
+          <button class="bg-accent text-white px-6 py-2 rounded-2xl hover:bg-accent/90 transition-all">Close</button>
+        </div>
+      `;
+      document.body.appendChild(confirmation);
+      
+      // Auto-close on button click
+      confirmation.querySelector('button').addEventListener('click', () => {
+        document.body.removeChild(confirmation);
+        if (waUrl) {
+          window.open(waUrl, '_blank');
+        }
+      });
+    });
+  </script>
+
+  <script>
+    // IntersectionObserver scroll reveal - elements stay visible by default
+    document.addEventListener('DOMContentLoaded', function() {
+      const revealElements = document.querySelectorAll('.reveal');
+      
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+          }
+          // If already visible, ensure styles are applied immediately
+          if (entry.target.style.opacity === '' || entry.target.style.opacity === '1') {
+            if (!entry.target.classList.contains('reveal-visible')) {
+              entry.target.style.opacity = '1';
+              entry.target.style.transform = 'translateY(0)';
+              entry.target.classList.add('reveal-visible');
+            }
+          }
+        });
+      }, {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      });
+      
+      revealElements.forEach(el => {
+        el.style.opacity = '1';
+        el.style.transform = 'translateY(0)';
+        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        observer.observe(el);
+      });
+    });
+  </script>
+
+</body>
+</html>
